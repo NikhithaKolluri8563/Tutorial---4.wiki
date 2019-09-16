@@ -1,3 +1,5 @@
+Nikhitha Kolluri - Api calls, Unit test cases and documentation
+Peddakam Dileep Reddy - Login, Registration and Video
 Tutorial 4
 
 •	This is the login page. If the user already registered he can login, else he has to register.
